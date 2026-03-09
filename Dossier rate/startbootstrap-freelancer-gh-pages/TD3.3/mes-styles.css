@@ -1,0 +1,18 @@
+ body{
+            background-color: #ccf;
+            letter-spacing: lem;
+           
+        }
+ p {
+            font-style: italic;
+            font-family: times,serif;
+        }
+div {
+    background-color: aqua;
+    border-color: red;
+    border width: 20px; 
+    height : 100px
+}
+    b.rouge {font: verdana 12px; color: #FF0000; }
+    .important {font style : arial; color : red ; font-weight : bold}
+        

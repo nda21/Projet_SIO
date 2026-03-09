@@ -1,0 +1,43 @@
+<html>
+      <head> 
+			<meta charset="utf-8">
+            <title>  titre du document </title> 
+      </head> 
+      <body>     
+	  
+	  
+	  <form method="post" action="accueil.php">
+login : <input name="login" ><br>
+mot de passe : <input name="mdp" type="password"><br>
+genre:
+<input type = "radio" name= "genre" value="Monsieur" checked>homme
+<input type = "radio" name ="genre" value ="Madame"> femme<br>
+catégorie:
+<select name="categorie">
+<option> ouvrier
+<option> cadre
+<option> sans emploi
+</select> 
+<br>
+
+Description: <br>
+<textarea name="message" rows="1" cols="40"></textarea><br>
+
+Nom:<br>
+<input name="nom" type = "nom"><br>
+Email:
+<input name="mail" type="messagerie"><br>
+<input type="submit" name= "OK">
+</form>
+<script>
+function checkpassword(){
+	const password = doucument.getElementById("password").value;
+	if (password.length <10) {
+		alert("Le mot de passe doit contenir au moins 10 caractéres.");
+		return false;
+	}
+	return true;
+	</script>
+ 
+       </body> 
+</html>

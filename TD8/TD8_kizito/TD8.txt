@@ -1,0 +1,44 @@
+<textarea id="message" name="message" rows="5" cols="40" placeholder="Écrivez votre texte ici..."></textarea>
+
+Une table qui demande :
+
+- nom 
+- prenom 
+- date de naissance 
+- login 
+- mot de passe 
+- Votre profession, étude ou chomage :
+
+Professionel ou il il y a une série de question :
+
+
+- Etes vous permifié (précisé votre voiture ):
+- Ou vous voyez dans 10 ans :
+- Quel est été votre rêve et tant petit 
+- Ton plus grand regret 
+
+Amoureux 
+
+- Avez vous déja été en couple ? (préciser combien de fois )
+- Avez vous deja pleurer pur un humain ( idiot(e)) 
+- Avez vous deja trompé ( préciser combien de fois ) 
+- Avez vous deja manipule ? 
+- Si vous avez deja été en goumin quel etait votre music à ce moment là 
+(donner le titre et l'artiste ) 
+
+Dilemme 
+
+Tu peux être toi-même, avec tes défauts, mais certaines personnes risquent de ne plus t’aimer autant.
+Ou tu peux te montrer sous ton meilleur jour pour plaire et être accepté, même si ce n’est pas complètement sincère.
+👉 Que choisis-tu : être authentique ou être apprécié ?
+
+On te propose de revivre un moment de ton passé pour corriger une erreur qui te hante, mais cela changerait tout ton présent — y compris les bonnes choses que tu as maintenant.
+👉 Tentes-tu de réparer ton passé, ou acceptes-tu ton présent tel qu’il est ?
+
+Tu découvres une vérité difficile sur toi (par exemple, une faiblesse ou une peur que tu n’osais pas reconnaître).
+Tu peux l’affronter, et peut-être grandir, mais cela te fera beaucoup souffrir.
+Ou tu peux l’ignorer, et continuer à vivre dans un certain confort psychologique.
+👉 Choisis-tu la lucidité douloureuse ou l’illusion apaisante ?
+
+
+Music

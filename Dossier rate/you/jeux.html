@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jeu Simple</title>
+    <style>
+        canvas {
+            border: 1px solid black;
+            background: #eee;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    
+    <script>
+        const canvas = document.getElementById('gameCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Joueur
+        const joueur = {
+            x: 400,
+            y: 300,
+            taille: 30,
+            vitesse: 5,
+            couleur: 'blue'
+        };
+        
+        // Contrôles
+        const touches = {
+            gauche: false,
+            droite: false,
+            haut: false,
+            bas: false
+        };
+        
+        // Écouteurs d'événements
+        window.addEventListener('keydown', function(e) {
+            switch(e.key) {
+                case 'ArrowLeft': touches.gauche = true; break;
+                case 'ArrowRight': touches.droite = true; break;
+                case 'ArrowUp': touches.haut = true; break;
+                case 'ArrowDown': touches.bas = true; break;
+            }
+        });
+        
+        window.addEventListener('keyup', function(e) {
+            switch(e.key) {
+                case 'ArrowLeft': touches.gauche = false; break;
+                case 'ArrowRight': touches.droite = false; break;
+                case 'ArrowUp': touches.haut = false; break;
+                case 'ArrowDown': touches.bas = false; break;
+            }
+        });
+        
+        // Boucle de jeu
+        function boucleJeu() {
+            // Effacer l'écran
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Déplacement
+            if (touches.gauche) joueur.x -= joueur.vitesse;
+            if (touches.droite) joueur.x += joueur.vitesse;
+            if (touches.haut) joueur.y -= joueur.vitesse;
+            if (touches.bas) joueur.y += joueur.vitesse;
+            
+            // Limites
+            joueur.x = Math.max(0, Math.min(joueur.x, canvas.width - joueur.taille));
+            joueur.y = Math.max(0, Math.min(joueur.y, canvas.height - joueur.taille));
+            
+            // Dessiner le joueur
+            ctx.fillStyle = joueur.couleur;
+            ctx.fillRect(joueur.x, joueur.y, joueur.taille, joueur.taille);
+            
+            // Prochaine frame
+            requestAnimationFrame(boucleJeu);
+        }
+        
+        // Démarrer le jeu
+        boucleJeu();
+    </script>
+</body>
+</html>

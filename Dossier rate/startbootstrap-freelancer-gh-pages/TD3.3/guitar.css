@@ -1,0 +1,21 @@
+a:hover { color : red}
+title{
+font-family;: "cursive"
+}
+img {
+    width:30%;
+    height:30%;
+}
+table{
+    border: blue;
+}
+.renseignement {
+    font-family: "cursive";
+    font-weight: "bold";
+}
+.Objet{
+    padding: 3px;
+    border-radius: 5px;
+    width: 200px;
+    box-shadow: 1px 1px 2px #C0C0C0 inset;
+}

@@ -1,0 +1,38 @@
+
+<html lang="fr">
+<head>
+    
+</head>
+<body>
+
+    <h2>Exemple de Table en HTML</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Âge</th>
+                <th>Profession</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Jean</td>
+                <td>28</td>
+                <td>Ingénieur</td>
+            </tr>
+            <tr>
+                <td>Marie</td>
+                <td>32</td>
+                <td>Designer</td>
+            </tr>
+            <tr>
+                <td>Paul</td>
+                <td>45</td>
+                <td>Développeur</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

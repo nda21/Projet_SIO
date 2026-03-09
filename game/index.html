@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Platformer Simple</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="score">Score: 0</div>
+    <div id="highscore">Best: 0</div>
+  </div>
+  <canvas id="game"></canvas>
+
+  <div id="overlay" class="hidden">
+    <div id="gameover">
+      <h1>Game Over</h1>
+      <p id="finalScore">Score: 0</p>
+      <button id="restartBtn">Restart</button>
+    </div>
+  </div>
+
+  <!-- Touch controls for mobile -->
+  <div id="touch-controls" class="hidden">
+    <button id="leftBtn">◀</button>
+    <button id="jumpBtn">▲</button>
+    <button id="rightBtn">▶</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
